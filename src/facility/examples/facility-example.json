@@ -1,0 +1,19 @@
+{
+  "name": "Al-Rajhi Restaurant",
+  "commercialRegistrationNumber": "CR123456789",
+  "classification": "Restaurant",
+  "city": "Riyadh",
+  "neighborhood": "Al-Malaz",
+  "numberOfEmployees": 25,
+  "creationYear": 2020,
+  "numberOfBranches": 3,
+  "mainBranchAddress": "King Fahd Road, Al-Malaz, Riyadh 12345",
+  "mainBranchLocationUrl": "https://maps.google.com/maps?q=King+Fahd+Road+Al-Malaz+Riyadh",
+  "facebookUrl": "https://facebook.com/alrajhirestaurant",
+  "instagramUrl": "https://instagram.com/alrajhirestaurant",
+  "twitterUrl": "https://twitter.com/alrajhirestaurant",
+  "linkedinUrl": "https://linkedin.com/company/alrajhirestaurant",
+  "websiteUrl": "https://alrajhirestaurant.com",
+  "userId": "user-uuid-here",
+  "isActive": true
+}
